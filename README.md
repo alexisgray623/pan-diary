@@ -26,7 +26,3 @@ The initial collection is fictional sample data. All changes are saved in browse
 - Add personal product photos.
 - Improve progress visualization and accessibility.
 - Test with real Project Pan participants and iterate from their feedback.
-
-## Development
-
-The initial interactive prototype was generated with AI assistance from the Project Pan concept. Review and test the source, then commit your own changes as the project evolves.
